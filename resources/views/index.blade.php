@@ -3,12 +3,15 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Brandon Johnson</title>
+    <title>Home</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="{{ template_asset('css/resume.css') }}">
 </head>
 <body class="Resume">
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
     <nav class="side-nav" aria-label="Primary">
         <a href="#top">Home</a>
         <a href="#about">About</a>
@@ -23,11 +26,11 @@
         <div class="hero-wash"></div>
         <div class="hero-copy">
             <h1>Brandon Johnson</h1>
-            <p class="role">I'm <b>Develope</b></p>
+            <p class="role">I'm <b>Developer</b><span class="typed-cursor" aria-hidden="true">|</span></p>
             <div class="social">
-                <a href="https://facebook.com/">Facebook</a>
-                <a href="https://twitter.com/">Twitter</a>
-                <a href="https://linkedin.com/in/">LinkedIn</a>
+                <a href="https://facebook.com/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg></a>
+                <a href="https://twitter.com/" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7.4c-.6.3-1.2.4-1.9.5a3.3 3.3 0 0 0 1.4-1.8 6.6 6.6 0 0 1-2.1.8 3.3 3.3 0 0 0-5.6 3 9.3 9.3 0 0 1-6.8-3.4 3.3 3.3 0 0 0 1 4.4 3.3 3.3 0 0 1-1.5-.4v.1a3.3 3.3 0 0 0 2.6 3.2 3.3 3.3 0 0 1-1.5.1 3.3 3.3 0 0 0 3.1 2.3A6.6 6.6 0 0 1 4 17.5 9.3 9.3 0 0 0 9 19c6 0 9.3-5 9.3-9.3v-.4A6.5 6.5 0 0 0 20 7.4z"/></svg></a>
+                <a href="https://linkedin.com/in/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9H3.7v11h2.8V9zM5.1 3.3A1.7 1.7 0 1 0 5.1 6.7 1.7 1.7 0 0 0 5.1 3.3zM20.3 13.4c0-3.2-1.7-4.7-4-4.7-1.8 0-2.6 1-3.1 1.7V9H10.4c0 1.8 0 11 0 11h2.8v-6.1c0-.3 0-.7.1-1 .3-.7.9-1.4 2-1.4 1.4 0 2 1.1 2 2.6V20h2.8v-6.6h.2z"/></svg></a>
             </div>
         </div>
     </header>
@@ -190,6 +193,11 @@
             <div class="wrap">
                 <h2>TESTIMONIALS</h2>
                 <div class="quotes">
+                    <article>
+                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <h3>Wilma Hover</h3>
+                        <p class="role-name">Example Inc. · Creator</p>
+                    </article>
                     <article>
                         <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
                         <h3>Wilma Hover</h3>
