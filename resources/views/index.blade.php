@@ -39,12 +39,12 @@
         <section class="section" id="about">
             <div class="wrap">
                 <h2>ABOUT</h2>
-                <p class="lead">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+                <p class="lead">I'm a designer and developer who loves turning complex problems into simple, beautiful interfaces. I work with startups and established brands to ship products people enjoy using.</p>
                 <div class="about">
                     <img class="portrait" src="{{ template_asset('img/content/ero-bgjpg.jpg') }}" alt="Brandon Johnson in a red beanie">
                     <div>
                         <h3>UI/UX Designer &amp; Web Developer.</h3>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <p>Over the past decade I've designed and built websites, apps and brand systems for clients across a range of industries.</p>
                         <div class="facts-list">
                             <p><span>Birthday:</span> 1 May 1995</p>
                             <p><span>Age:</span> 30</p>
@@ -55,8 +55,8 @@
                             <p><span>City:</span> New York, USA</p>
                             <p><span>Freelance:</span> Available</p>
                         </div>
-                        <p>Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut. Nulla accusantium dolor incidunt officia tempore. Et eius omnis.</p>
-                        <p>Cupiditate ut dicta maxime officiis quidem quia. Sed et consectetur qui quia repellendus itaque neque. Aliquid amet quidem ut quaerat cupiditate. Ab et eum qui repellendus omnis culpa magni laudantium dolores.</p>
+                        <p>I care about the details, from typography and spacing to performance and accessibility, and I believe good design should be invisible and effortless to use.</p>
+                        <p>When I'm not at my desk you'll find me sketching ideas, exploring new tools, or sharing what I learn with the wider design community.</p>
                     </div>
                 </div>
             </div>
@@ -65,7 +65,7 @@
         <section class="section" id="facts">
             <div class="wrap">
                 <h2>FACTS</h2>
-                <p class="lead">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit.</p>
+                <p class="lead">A few numbers from a decade of design and development work.</p>
                 <div class="counts">
                     <p><strong>232</strong><span>Happy Clients</span></p>
                     <p><strong>521</strong><span>Projects</span></p>
@@ -79,11 +79,11 @@
             <div class="wrap">
                 <h2>SKILLS</h2>
                 <div class="skills">
-                    <article><h3>1. Your skill</h3><p>Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut.</p></article>
-                    <article><h3>2. Your skill</h3><p>Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut.</p></article>
-                    <article><h3>3. Your skill</h3><p>Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut.</p></article>
-                    <article><h3>4. Your skill</h3><p>Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut.</p></article>
-                    <article><h3>5. Your skill</h3><p>Officiis eligendi itaque labore et dolorum mollitia officiis optio vero. Quisquam sunt adipisci omnis et ut.</p></article>
+                    <article><h3>UI &amp; UX Design</h3><p>Wireframes, prototypes and polished interfaces that put the user first.</p></article>
+                    <article><h3>Front-End Development</h3><p>Clean, accessible HTML, CSS and JavaScript that works on every screen.</p></article>
+                    <article><h3>Brand Identity</h3><p>Logos, type systems and visual guidelines that give a brand a clear voice.</p></article>
+                    <article><h3>Prototyping</h3><p>Interactive mock-ups that let you test and refine ideas before building.</p></article>
+                    <article><h3>Design Systems</h3><p>Reusable components and patterns that keep products consistent as they grow.</p></article>
                 </div>
             </div>
         </section>
@@ -91,17 +91,17 @@
         <section class="section" id="resume">
             <div class="wrap">
                 <h2>RESUME</h2>
-                <p class="lead">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit.</p>
+                <p class="lead">A snapshot of my education and the roles that have shaped my career.</p>
                 <div class="resume-grid">
                     <div>
-                        <h3>Sumary</h3>
+                        <h3>Summary</h3>
                         <article class="block">
                             <h4>Brandon Johnson</h4>
                             <p>Innovative and deadline-driven Graphic Designer with 3+ years of experience designing and developing user-centered digital/print marketing material from initial concept to final, polished deliverable.</p>
                             <ul>
-                                <li>Portland par 127,Orlando, FL</li>
+                                <li>127 Portland Ave, Orlando, FL</li>
                                 <li>(123) 456-7891</li>
-                                <li>alice.barkley@example.com</li>
+                                <li>brandon.johnson@example.com</li>
                             </ul>
                         </article>
                         <h3>Education</h3>
@@ -109,13 +109,13 @@
                             <h4>Master of Fine Arts &amp; Graphic Design</h4>
                             <p class="when">2015 - 2016</p>
                             <p>Rochester Institute of Technology, Rochester, NY</p>
-                            <p>Qui deserunt veniam. Et sed aliquam labore tempore sed quisquam iusto autem sit. Ea vero voluptatum qui ut dignissimos deleniti nerada porti sand markend</p>
+                            <p>Focused on interaction design and visual communication, graduating with distinction and a portfolio of student-led projects.</p>
                         </article>
                         <article class="block">
                             <h4>Bachelor of Fine Arts &amp; Graphic Design</h4>
                             <p class="when">2010 - 2014</p>
                             <p>Rochester Institute of Technology, Rochester, NY</p>
-                            <p>Quia nobis sequi est occaecati aut. Repudiandae et iusto quae reiciendis et quis Eius vel ratione eius unde vitae rerum voluptates asperiores voluptatem Earum molestiae consequatur neque etlon sader mart dila</p>
+                            <p>Studied the fundamentals of graphic design, typography and colour, building the foundation for a career in digital product work.</p>
                         </article>
                     </div>
                     <div>
@@ -150,7 +150,7 @@
         <section class="section" id="portfolio">
             <div class="wrap">
                 <h2>PORTFOLIO</h2>
-                <p class="lead">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit.</p>
+                <p class="lead">A selection of recent projects across apps, print and the web.</p>
                 <div class="filters" role="tablist">
                     <button type="button" class="active" data-filter="all">ALL</button>
                     <button type="button" data-filter="app">APP</button>
@@ -177,14 +177,14 @@
         <section class="section" id="services">
             <div class="wrap">
                 <h2>SERVICES</h2>
-                <p class="lead">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit.</p>
+                <p class="lead">How I can help bring your next project to life.</p>
                 <div class="services">
-                    <article><h3>Lorem Ipsum</h3><p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p></article>
-                    <article><h3>Sed Perspiciatis</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</p></article>
-                    <article><h3>Magni Dolores</h3><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</p></article>
-                    <article><h3>Nemo Enim</h3><p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis</p></article>
-                    <article><h3>Dele Cardo</h3><p>Quis consequatur saepe eligendi voluptatem consequatur dolor consequuntur</p></article>
-                    <article><h3>Divera Don</h3><p>Modi nostrum vel laborum. Porro fugit error sit minus sapiente sit aspernatur</p></article>
+                    <article><h3>Web Design</h3><p>Responsive, modern websites designed around your audience and your goals.</p></article>
+                    <article><h3>App Design</h3><p>Intuitive mobile and web app experiences, from first sketch to final screen.</p></article>
+                    <article><h3>Branding</h3><p>Distinctive identities that help your business stand out and stay memorable.</p></article>
+                    <article><h3>Illustration</h3><p>Custom illustrations and icons that bring personality to your product.</p></article>
+                    <article><h3>Consulting</h3><p>Design reviews and advice to help your team ship better, faster.</p></article>
+                    <article><h3>Development</h3><p>Hand-coded front-ends that turn designs into fast, accessible pages.</p></article>
                 </div>
             </div>
         </section>
@@ -194,29 +194,29 @@
                 <h2>TESTIMONIALS</h2>
                 <div class="quotes">
                     <article>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p>Brandon redesigned our product from the ground up. Sign-ups climbed and our users finally find what they need.</p>
                         <h3>Wilma Hover</h3>
-                        <p class="role-name">Example Inc. · Creator</p>
+                        <p class="role-name">Nimbus App · Founder</p>
                     </article>
                     <article>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
-                        <h3>Wilma Hover</h3>
-                        <p class="role-name">Example Inc. · Creator</p>
+                        <p>A rare designer who also writes solid code. The handoff was seamless and the result shipped ahead of schedule.</p>
+                        <h3>Daniel Reyes</h3>
+                        <p class="role-name">Craftline · CTO</p>
                     </article>
                     <article>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p>Our new brand feels like us. Brandon listened carefully and turned a vague brief into something we're proud of.</p>
                         <h3>Hattie Nelson</h3>
-                        <p class="role-name">Example Inc. · Game Designer</p>
+                        <p class="role-name">Fernwood Studio · Director</p>
                     </article>
                     <article>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p>Clear communication, thoughtful design and no drama. I'd hire him again for any project without hesitation.</p>
                         <h3>John Doe</h3>
-                        <p class="role-name">Example Inc. · Social Media Ninja</p>
+                        <p class="role-name">Bright Market · Product Lead</p>
                     </article>
                     <article>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p>The site is fast, accessible and beautiful. Our customers notice the difference and so does our team.</p>
                         <h3>Mark Brown</h3>
-                        <p class="role-name">Example Inc. · Social Media Ninja</p>
+                        <p class="role-name">Oak &amp; Iron · Owner</p>
                     </article>
                 </div>
             </div>
